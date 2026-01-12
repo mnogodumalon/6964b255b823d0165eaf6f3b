@@ -1,0 +1,544 @@
+{
+  "appgroup_id": "6964b255b823d0165eaf6f3b",
+  "appgroup_name": "Reklamationsmanagement",
+  "apps": {
+    "kunden": {
+      "app_id": "6964b218c7b6da013bbdb6c4",
+      "name": "Kunden",
+      "controls": {
+        "kundennummer": {
+          "identifier": "kundennummer",
+          "label": "Kundennummer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "anrede": {
+          "identifier": "anrede",
+          "label": "Anrede",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "herr": "Herr",
+            "frau": "Frau",
+            "divers": "Divers",
+            "keine_angabe": "Keine Angabe"
+          }
+        },
+        "vorname": {
+          "identifier": "vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "nachname": {
+          "identifier": "nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "email": {
+          "identifier": "email",
+          "label": "E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`)."
+        },
+        "telefon": {
+          "identifier": "telefon",
+          "label": "Telefon",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
+        },
+        "strasse": {
+          "identifier": "strasse",
+          "label": "Stra\u00dfe",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "hausnummer": {
+          "identifier": "hausnummer",
+          "label": "Hausnummer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "postleitzahl": {
+          "identifier": "postleitzahl",
+          "label": "Postleitzahl",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "stadt": {
+          "identifier": "stadt",
+          "label": "Stadt",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "land": {
+          "identifier": "land",
+          "label": "Land",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        }
+      }
+    },
+    "mitarbeiter": {
+      "app_id": "6964b221f4f5d0c48a1cfb6a",
+      "name": "Mitarbeiter",
+      "controls": {
+        "vorname": {
+          "identifier": "vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "nachname": {
+          "identifier": "nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "email": {
+          "identifier": "email",
+          "label": "E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`)."
+        },
+        "zweigstelle": {
+          "identifier": "zweigstelle",
+          "label": "Zweigstelle",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "abteilung": {
+          "identifier": "abteilung",
+          "label": "Abteilung",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "rolle": {
+          "identifier": "rolle",
+          "label": "Rolle",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "sachbearbeiter": "Sachbearbeiter",
+            "teamleiter": "Teamleiter"
+          }
+        }
+      }
+    },
+    "reklamationen": {
+      "app_id": "6964b2228c1556a74df53a89",
+      "name": "Reklamationen",
+      "controls": {
+        "reklamationsnummer": {
+          "identifier": "reklamationsnummer",
+          "label": "Reklamationsnummer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "kunde": {
+          "identifier": "kunde",
+          "label": "Kunde",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6964b218c7b6da013bbdb6c4"
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung der Reklamation",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "bild_1": {
+          "identifier": "bild_1",
+          "label": "Bild 1",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file",
+          "description": "An uploaded file. (Or `null`/`None`)\n\nThe field value will be a URL to download the file in the form `https://<hostname>/files/<app-id>/data/<record-id>/<control-identifier>/<internal-id>` or `null`."
+        },
+        "bild_2": {
+          "identifier": "bild_2",
+          "label": "Bild 2",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file",
+          "description": "An uploaded file. (Or `null`/`None`)\n\nThe field value will be a URL to download the file in the form `https://<hostname>/files/<app-id>/data/<record-id>/<control-identifier>/<internal-id>` or `null`."
+        },
+        "bild_3": {
+          "identifier": "bild_3",
+          "label": "Bild 3",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file",
+          "description": "An uploaded file. (Or `null`/`None`)\n\nThe field value will be a URL to download the file in the form `https://<hostname>/files/<app-id>/data/<record-id>/<control-identifier>/<internal-id>` or `null`."
+        },
+        "reklamationsbetrag": {
+          "identifier": "reklamationsbetrag",
+          "label": "Reklamationsbetrag (EUR)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        },
+        "status": {
+          "identifier": "status",
+          "label": "Status",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "neu_eingereicht": "Neu eingereicht",
+            "in_pruefung": "In Pr\u00fcfung",
+            "wartet_auf_kunde": "Wartet auf Kundenreaktion",
+            "genehmigt": "Genehmigt",
+            "abgelehnt": "Abgelehnt",
+            "automatisch_geschlossen": "Automatisch geschlossen",
+            "abgeschlossen": "Abgeschlossen"
+          }
+        },
+        "einreichungsdatum": {
+          "identifier": "einreichungsdatum",
+          "label": "Einreichungsdatum",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        }
+      }
+    },
+    "pruefungen": {
+      "app_id": "6964b223023003597d03389c",
+      "name": "Pr\u00fcfungen",
+      "controls": {
+        "sachbearbeiter": {
+          "identifier": "sachbearbeiter",
+          "label": "Sachbearbeiter",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6964b221f4f5d0c48a1cfb6a"
+        },
+        "pruefungsdatum": {
+          "identifier": "pruefungsdatum",
+          "label": "Pr\u00fcfungsdatum",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        },
+        "pruefungsergebnis": {
+          "identifier": "pruefungsergebnis",
+          "label": "Pr\u00fcfungsergebnis",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "berechtigt": "Berechtigt",
+            "teilweise_berechtigt": "Teilweise berechtigt",
+            "nicht_berechtigt": "Nicht berechtigt",
+            "weitere_infos_erforderlich": "Weitere Informationen erforderlich"
+          }
+        },
+        "kommentar": {
+          "identifier": "kommentar",
+          "label": "Kommentar zur Pr\u00fcfung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "reklamation": {
+          "identifier": "reklamation",
+          "label": "Reklamation",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6964b2228c1556a74df53a89"
+        }
+      }
+    },
+    "freigaben": {
+      "app_id": "6964b2247340bfe137797f2c",
+      "name": "Freigaben",
+      "controls": {
+        "reklamation": {
+          "identifier": "reklamation",
+          "label": "Reklamation",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6964b2228c1556a74df53a89"
+        },
+        "teamleiter": {
+          "identifier": "teamleiter",
+          "label": "Teamleiter",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6964b221f4f5d0c48a1cfb6a"
+        },
+        "freigabedatum": {
+          "identifier": "freigabedatum",
+          "label": "Freigabedatum",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        },
+        "freigabestatus": {
+          "identifier": "freigabestatus",
+          "label": "Freigabestatus",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "abgelehnt": "Abgelehnt",
+            "zurueckgestellt": "Zur\u00fcckgestellt",
+            "freigegeben": "Freigegeben"
+          }
+        },
+        "begruendung": {
+          "identifier": "begruendung",
+          "label": "Begr\u00fcndung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        }
+      }
+    },
+    "statusaenderungen": {
+      "app_id": "6964b2258393ef404b179ba7",
+      "name": "Status\u00e4nderungen",
+      "controls": {
+        "reklamation": {
+          "identifier": "reklamation",
+          "label": "Reklamation",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6964b2228c1556a74df53a89"
+        },
+        "alter_status": {
+          "identifier": "alter_status",
+          "label": "Alter Status",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "neu_eingereicht": "Neu eingereicht",
+            "in_pruefung": "In Pr\u00fcfung",
+            "wartet_auf_kunde": "Wartet auf Kundenreaktion",
+            "genehmigt": "Genehmigt",
+            "abgelehnt": "Abgelehnt",
+            "automatisch_geschlossen": "Automatisch geschlossen",
+            "abgeschlossen": "Abgeschlossen"
+          }
+        },
+        "neuer_status": {
+          "identifier": "neuer_status",
+          "label": "Neuer Status",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "neu_eingereicht": "Neu eingereicht",
+            "in_pruefung": "In Pr\u00fcfung",
+            "wartet_auf_kunde": "Wartet auf Kundenreaktion",
+            "genehmigt": "Genehmigt",
+            "abgelehnt": "Abgelehnt",
+            "automatisch_geschlossen": "Automatisch geschlossen",
+            "abgeschlossen": "Abgeschlossen"
+          }
+        },
+        "aenderungsdatum": {
+          "identifier": "aenderungsdatum",
+          "label": "\u00c4nderungsdatum",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        },
+        "aenderungsgrund": {
+          "identifier": "aenderungsgrund",
+          "label": "\u00c4nderungsgrund",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "bearbeiter": {
+          "identifier": "bearbeiter",
+          "label": "Bearbeiter",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        }
+      }
+    },
+    "reklamation_einreichen": {
+      "app_id": "6964b2260b26d98994b4ec29",
+      "name": "Reklamation einreichen",
+      "controls": {
+        "kundennummer": {
+          "identifier": "kundennummer",
+          "label": "Kundennummer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "anrede": {
+          "identifier": "anrede",
+          "label": "Anrede",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "herr": "Herr",
+            "frau": "Frau",
+            "divers": "Divers",
+            "keine_angabe": "Keine Angabe"
+          }
+        },
+        "kunde_vorname": {
+          "identifier": "kunde_vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "kunde_nachname": {
+          "identifier": "kunde_nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "kunde_email": {
+          "identifier": "kunde_email",
+          "label": "E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`)."
+        },
+        "kunde_telefon": {
+          "identifier": "kunde_telefon",
+          "label": "Telefon",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
+        },
+        "rechnungsnummer": {
+          "identifier": "rechnungsnummer",
+          "label": "Rechnungsnummer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "reklamation_beschreibung": {
+          "identifier": "reklamation_beschreibung",
+          "label": "Beschreibung des Problems",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "bild_1": {
+          "identifier": "bild_1",
+          "label": "Bild 1",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file",
+          "description": "An uploaded file. (Or `null`/`None`)\n\nThe field value will be a URL to download the file in the form `https://<hostname>/files/<app-id>/data/<record-id>/<control-identifier>/<internal-id>` or `null`."
+        },
+        "bild_2": {
+          "identifier": "bild_2",
+          "label": "Bild 2",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file",
+          "description": "An uploaded file. (Or `null`/`None`)\n\nThe field value will be a URL to download the file in the form `https://<hostname>/files/<app-id>/data/<record-id>/<control-identifier>/<internal-id>` or `null`."
+        },
+        "bild_3": {
+          "identifier": "bild_3",
+          "label": "Bild 3",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file",
+          "description": "An uploaded file. (Or `null`/`None`)\n\nThe field value will be a URL to download the file in the form `https://<hostname>/files/<app-id>/data/<record-id>/<control-identifier>/<internal-id>` or `null`."
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Kunden",
+      "Mitarbeiter",
+      "Reklamationen",
+      "Pr\u00fcfungen",
+      "Freigaben",
+      "Status\u00e4nderungen",
+      "Reklamation einreichen"
+    ]
+  }
+}
